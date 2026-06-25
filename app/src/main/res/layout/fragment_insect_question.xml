@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layoutDirection="locale"
+    tools:context=".ui.fragments.InsectQuestionFragment">
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:alpha="0.35"
+        android:background="@drawable/imagebg" />
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?actionBarSize"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:navigationIcon="@drawable/icon_back_fragment"
+        app:titleTextAppearance="@style/toolbarMain" />
+
+    <com.example.barkbattle.ui.customView.CustomProgressBar
+        android:id="@+id/customProgressBar"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_15sdp"
+        android:layout_marginHorizontal="@dimen/_20sdp"
+        android:layout_marginTop="@dimen/_20sdp"
+        app:layout_constraintTop_toBottomOf="@+id/toolbar" />
+
+
+    <TextView
+        android:id="@+id/tvName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/_10sdp"
+        android:layout_marginTop="@dimen/_30sdp"
+        android:fontFamily="@font/outfit_bold"
+        android:text="@string/where_did_you_spot_this_insect"
+        android:textAlignment="center"
+        android:textColor="@color/btn_bg_color"
+        android:textSize="@dimen/_17ssp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/customProgressBar" />
+
+
+    <LinearLayout
+        android:gravity="center"
+        android:id="@+id/con1"
+        android:layout_marginStart="@dimen/_16sdp"
+        android:orientation="vertical"
+        android:layout_width="0dp"
+        app:layout_constraintEnd_toStartOf="@id/con2"
+        android:layout_height="@dimen/_120sdp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvName">
+
+        <ImageView
+            android:id="@+id/img"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_70sdp"
+            android:adjustViewBounds="true"
+            android:src="@drawable/forest"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvName" />
+
+        <TextView
+            android:id="@+id/tvScientist"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/outfit_medium"
+            android:text="@string/forest"
+            android:textColor="@color/black"
+            android:textSize="@dimen/_12ssp"
+            app:layout_constraintEnd_toEndOf="@+id/imageScrientist"
+            app:layout_constraintStart_toStartOf="@+id/imageScrientist"
+            app:layout_constraintTop_toBottomOf="@+id/imageScrientist" />
+
+        <RadioButton
+            android:layout_width="@dimen/_20sdp"
+            android:layout_marginTop="@dimen/_13sdp"
+            android:layout_height="@dimen/_20sdp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/con2"
+        app:layout_constraintEnd_toStartOf="@id/con3"
+        android:orientation="vertical"
+        android:layout_marginHorizontal="@dimen/_8sdp"
+        android:gravity="center"
+        android:layout_width="0dp"
+        app:layout_constraintStart_toEndOf="@id/con1"
+        android:layout_height="@dimen/_120sdp"
+        app:layout_constraintTop_toBottomOf="@+id/tvName">
+
+        <ImageView
+            android:id="@+id/img2"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_70sdp"
+            android:adjustViewBounds="true"
+            android:src="@drawable/public_green_space"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvName" />
+
+        <TextView
+            android:id="@+id/tvScientist2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textAlignment="center"
+            android:fontFamily="@font/outfit_medium"
+            android:text="@string/public_green_space"
+            android:textColor="@color/black"
+            android:textSize="@dimen/_12ssp"
+            app:layout_constraintEnd_toEndOf="@+id/imageScrientist"
+            app:layout_constraintStart_toStartOf="@+id/imageScrientist"
+            app:layout_constraintTop_toBottomOf="@+id/imageScrientist" />
+
+        <RadioButton
+            android:layout_width="@dimen/_20sdp"
+
+            android:layout_height="@dimen/_20sdp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/con3"
+        app:layout_constraintStart_toEndOf="@id/con2"
+        android:layout_marginEnd="@dimen/_16sdp"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:orientation="vertical"
+        android:layout_width="0dp"
+        android:gravity="center"
+        android:layout_height="@dimen/_120sdp"
+        app:layout_constraintTop_toBottomOf="@+id/tvName">
+
+        <ImageView
+            android:id="@+id/img3"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_70sdp"
+            android:adjustViewBounds="true"
+            android:src="@drawable/home"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvName" />
+
+        <TextView
+            android:id="@+id/tvScientist3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/outfit_medium"
+            android:text="@string/home"
+            android:textColor="@color/black"
+            android:textSize="@dimen/_12ssp"
+            app:layout_constraintEnd_toEndOf="@+id/imageScrientist"
+            app:layout_constraintStart_toStartOf="@+id/imageScrientist"
+            app:layout_constraintTop_toBottomOf="@+id/imageScrientist" />
+
+        <RadioButton
+            android:layout_width="@dimen/_20sdp"
+            android:layout_marginTop="@dimen/_13sdp"
+            android:layout_height="@dimen/_20sdp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:gravity="center"
+        android:id="@+id/con4"
+        android:layout_marginTop="@dimen/_20sdp"
+        android:layout_marginStart="@dimen/_16sdp"
+        android:orientation="vertical"
+        android:layout_width="0dp"
+        app:layout_constraintEnd_toStartOf="@id/con2"
+        android:layout_height="@dimen/_120sdp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/con3">
+
+        <ImageView
+            android:id="@+id/img4"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_70sdp"
+            android:adjustViewBounds="true"
+            android:src="@drawable/border"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvName" />
+
+        <TextView
+            android:id="@+id/tvScientist4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/outfit_medium"
+            android:text="@string/border_custom"
+            android:textColor="@color/black"
+            android:textSize="@dimen/_12ssp"
+            app:layout_constraintEnd_toEndOf="@+id/imageScrientist"
+            app:layout_constraintStart_toStartOf="@+id/imageScrientist"
+            app:layout_constraintTop_toBottomOf="@+id/imageScrientist" />
+
+        <RadioButton
+            android:layout_width="@dimen/_20sdp"
+            android:layout_height="@dimen/_20sdp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/con5"
+        app:layout_constraintEnd_toStartOf="@id/con3"
+        android:orientation="vertical"
+        android:layout_marginTop="@dimen/_20sdp"
+        android:layout_marginHorizontal="@dimen/_8sdp"
+        android:gravity="center"
+        android:layout_width="0dp"
+        app:layout_constraintStart_toEndOf="@id/con1"
+        android:layout_height="@dimen/_120sdp"
+        app:layout_constraintTop_toBottomOf="@+id/con3">
+
+        <ImageView
+            android:id="@+id/img5"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_70sdp"
+            android:adjustViewBounds="true"
+            android:src="@drawable/collection"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvName" />
+
+        <TextView
+            android:id="@+id/tvScientist5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/outfit_medium"
+            android:text="@string/collection"
+            android:textColor="@color/black"
+            android:textSize="@dimen/_12ssp"
+            app:layout_constraintEnd_toEndOf="@+id/imageScrientist"
+            app:layout_constraintStart_toStartOf="@+id/imageScrientist"
+            app:layout_constraintTop_toBottomOf="@+id/imageScrientist" />
+
+        <RadioButton
+            android:layout_width="@dimen/_20sdp"
+            android:layout_height="@dimen/_20sdp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/con6"
+        app:layout_constraintStart_toEndOf="@id/con2"
+        android:layout_marginEnd="@dimen/_16sdp"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="@dimen/_20sdp"
+        android:orientation="vertical"
+        android:layout_width="0dp"
+        android:gravity="center"
+        android:layout_height="@dimen/_120sdp"
+        app:layout_constraintTop_toBottomOf="@+id/con3">
+
+        <ImageView
+            android:id="@+id/img6"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_70sdp"
+            android:adjustViewBounds="true"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvName" />
+
+        <TextView
+            android:id="@+id/tvScientist6"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/outfit_medium"
+            android:text="@string/other"
+            android:textColor="@color/black"
+            android:textSize="@dimen/_12ssp"
+            app:layout_constraintEnd_toEndOf="@+id/imageScrientist"
+            app:layout_constraintStart_toStartOf="@+id/imageScrientist"
+            app:layout_constraintTop_toBottomOf="@+id/imageScrientist" />
+
+        <RadioButton
+            android:layout_width="@dimen/_20sdp"
+            android:layout_height="@dimen/_20sdp" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvNext"
+        android:layout_width="@dimen/_80sdp"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="@dimen/_15sdp"
+        android:layout_marginBottom="@dimen/_20sdp"
+        android:background="@drawable/background_btn_color"
+        android:fontFamily="@font/outfit_medium"
+        android:gravity="center"
+        android:paddingHorizontal="@dimen/_16sdp"
+        android:paddingVertical="@dimen/_5sdp"
+        android:text="@string/next"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_14ssp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,62 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.BarkBattle" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="colorPrimary">@color/btn_bg_color</item>
+        <item name="colorPrimaryVariant">@color/btn_bg_color</item>
+        <item name="colorPrimaryDark">@color/btn_bg_color</item>
+        <item name="colorOutline">@color/white</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">false</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">@color/btn_bg_color</item>
+        <item name="android:navigationBarColor">@color/white</item>
+        <!--   <item name="android:windowOptOutEdgeToEdgeEnforcement" tools:targetApi="35">true</item>-->
+        <item name="android:forceDarkAllowed" tools:targetApi="q">false</item>
+
+    </style>
+
+    <style name="CircleShapeAppearance" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+
+    <style name="shapeAbleGalleryImageRound">
+        <item name="cornerSize">@dimen/_6sdp</item>
+    </style>
+
+    <style name="shapeAbleGalleryImageRound12">
+        <item name="cornerSize">@dimen/_12sdp</item>
+    </style>
+
+
+    <style name="Theme.BarkBattle" parent="Base.Theme.BarkBattle" />
+
+
+    <style name="toolbarMain" parent="Widget.MaterialComponents.Toolbar">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/_16ssp</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:fontFamily">@font/outfit_semibold</item>
+    </style>
+
+    <!--<style name="toolbarMain" parent="Widget.MaterialComponents.Toolbar">
+        <item name="android:textSize">@dimen/_16ssp</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:fontFamily">@font/outfit_semibold</item>
+    </style>-->
+
+
+    <style name="toolbarMainImage" parent="Widget.MaterialComponents.Toolbar">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/_16ssp</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:fontFamily">@font/outfit_semibold</item>
+    </style>
+
+    <style name="CircleImageShape">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+</resources>

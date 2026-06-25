@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="lineColor">#B3FFFFFF</color>
+    <color name="primaryColor">#1C1F2E</color>
+
+    <color name="bg_color">#101323</color>
+    <color name="color_text_field">#1C1F2E</color>
+
+    <color name="textTitleSaved">#222222</color>
+    <color name="rippleColor">?attr/colorControlHighlight</color>
+
+    <color name="splash_bg">#F5F5F5</color>
+    <color name="textHintColor">#999999</color>
+    <color name="bgColorName">#84C14B</color>
+
+    <color name="colorTransparent">#00000000</color>
+    <color name="viewBottomLayout">#EBEDF3</color>
+
+
+    <color name="scolyt_dark_green">#1A3D31</color>
+    <color name="scolyt_gold">#C9B864</color>
+    <color name="btn_bg_color">#3F635C</color>
+    <color name="scolyt_orange_transparent">#80D34817</color>
+
+
+    <color name="step_inner_third">#918485</color>
+    <color name="step_inner_first">#855D5D</color>
+    <color name="step_outline_first">#9B320E</color>
+</resources>

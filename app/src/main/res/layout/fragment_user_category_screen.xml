@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layoutDirection="locale"
+    tools:context=".ui.fragments.UserCategoryScreen">
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:alpha="0.35"
+        android:background="@drawable/imagebg" />
+
+    <com.google.android.material.appbar.MaterialToolbar
+
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?actionBarSize"
+        android:background="@color/colorTransparent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/_10sdp"
+        android:layout_marginTop="@dimen/_30sdp"
+        android:fontFamily="@font/outfit_bold"
+        android:text="@string/are_you"
+        android:textAlignment="center"
+        android:textColor="@color/btn_bg_color"
+        android:textSize="@dimen/_20ssp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/toolbar" />
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/imgProfessional"
+        android:layout_width="@dimen/_100sdp"
+        android:layout_height="@dimen/_100sdp"
+        android:layout_marginTop="@dimen/_50sdp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/professional"
+        app:layout_constraintEnd_toStartOf="@+id/imageScrientist"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvName"
+        app:shapeAppearanceOverlay="@style/CircleImageShape"
+        app:strokeColor="@color/selector_image_stroke"
+        app:strokeWidth="@dimen/_4sdp" />
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/imageScrientist"
+        android:layout_width="@dimen/_100sdp"
+        android:layout_height="@dimen/_100sdp"
+        android:layout_marginTop="@dimen/_50sdp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/scientist"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/imgProfessional"
+        app:layout_constraintTop_toBottomOf="@id/tvName"
+        app:layout_constraintVertical_chainStyle="packed"
+        app:shapeAppearanceOverlay="@style/CircleImageShape"
+        app:strokeColor="@color/selector_image_stroke"
+        app:strokeWidth="@dimen/_4sdp" />
+
+    <TextView
+        android:id="@+id/tvProfessional"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:fontFamily="@font/outfit_medium"
+        android:text="@string/forestry_professional"
+        android:textAlignment="center"
+        android:textColor="@color/black"
+        android:textSize="@dimen/_12ssp"
+        app:layout_constraintEnd_toEndOf="@+id/imgProfessional"
+        app:layout_constraintStart_toStartOf="@+id/imgProfessional"
+        app:layout_constraintTop_toBottomOf="@+id/imgProfessional" />
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/imgEntomologist"
+        android:layout_width="@dimen/_100sdp"
+        android:layout_height="@dimen/_100sdp"
+        android:layout_marginTop="@dimen/_50sdp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/entomologist"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvProfessional"
+        app:shapeAppearanceOverlay="@style/CircleImageShape"
+        app:strokeColor="@color/selector_image_stroke"
+        app:strokeWidth="@dimen/_4sdp" />
+
+    <TextView
+        android:id="@+id/tvScientist"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:fontFamily="@font/outfit_medium"
+        android:text="@string/scientist"
+        android:textColor="@color/black"
+        android:textSize="@dimen/_12ssp"
+        app:layout_constraintEnd_toEndOf="@+id/imageScrientist"
+        app:layout_constraintStart_toStartOf="@+id/imageScrientist"
+        app:layout_constraintTop_toBottomOf="@+id/imageScrientist" />
+
+    <TextView
+        android:id="@+id/tvEntomologist"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/_20sdp"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:fontFamily="@font/outfit_medium"
+        android:text="@string/passionate_entomologist"
+        android:textAlignment="center"
+        android:textColor="@color/black"
+        android:textSize="@dimen/_12ssp"
+        app:layout_constraintEnd_toEndOf="@+id/imgEntomologist"
+        app:layout_constraintStart_toStartOf="@+id/imgEntomologist"
+        app:layout_constraintTop_toBottomOf="@+id/imgEntomologist" />
+
+    <TextView
+        android:id="@+id/tvNext"
+        android:layout_width="@dimen/_80sdp"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="@dimen/_15sdp"
+        android:layout_marginBottom="@dimen/_20sdp"
+        android:background="@drawable/background_btn_color"
+        android:fontFamily="@font/outfit_medium"
+        android:gravity="center"
+        android:paddingHorizontal="@dimen/_16sdp"
+        android:paddingVertical="@dimen/_5sdp"
+        android:text="@string/next"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_14ssp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
