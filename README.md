@@ -88,4 +88,4 @@ Return confidence scores as fractions from 0 to 1. To match a prediction to the 
 
 ## Project credits
 
-Owais Ahmed Khan and Muhammad Shiraz developed ScolyteNET as a Master 1 Internet of Things project at Université Marie et Louis Pasteur in Montbéliard, France, under the supervision of Dr. Coralie Bertheau-Rossel and Pierre-Emmanuel Leni. The companion report is titled *ScolyteNET: A Mobile-to-Cloud Architecture for Real-Time, Field-Ready Bark Beetle Identification*.
+Owais Ahmed Khan developed ScolyteNET as a Master 1 Internet of Things project at Université Marie et Louis Pasteur in Montbéliard, France, under the supervision of Dr. Coralie Bertheau-Rossel and Pierre-Emmanuel Leni. The companion report is titled *ScolyteNET: A Mobile-to-Cloud Architecture for Real-Time, Field-Ready Bark Beetle Identification*.
